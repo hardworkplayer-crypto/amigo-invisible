@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #102d26, #20543d);
+    min-height: 100vh;
+    color: white;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 450px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.snow {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #ffd477;
+}
+
+header p {
+    margin-top: 12px;
+    color: #d7e9dc;
+}
+
+.card {
+    background: #ffffff;
+    color: #25352c;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #0004;
+}
+
+.card h2 {
+    margin-bottom: 25px;
+    color: #20543d;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.add-box {
+    display: flex;
+    gap: 8px;
+}
+
+.add-box button {
+    width: 50px;
+    border: none;
+    border-radius: 10px;
+    background: #d9a83f;
+    color: white;
+    font-size: 25px;
+}
+
+.card h3 {
+    margin-top: 25px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 12px;
+}
+
+li {
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #edf5ef;
+    border-radius: 8px;
+}
+
+.main-button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    background: #d5a43c;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+button {
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #d7e9dc;
+    font-size: 13px;
+}
+
+.reveal-card {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.reveal-card select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.result-name {
+    font-size: 35px;
+    font-weight: bold;
+    color: #d5a43c;
+    margin: 25px 0;
+    animation: appear 0.8s ease;
+}
+
+#resultSection {
+    margin-top: 30px;
+}
+
+#funnyVideo {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 15px;
+    background: black;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.gift-container {
+    margin: 35px auto;
+    text-align: center;
+}
+
+.gift {
+    width: 120px;
+    height: 110px;
+    position: relative;
+    margin: 20px auto;
+}
+
+.gift-box {
+    position: absolute;
+    bottom: 0;
+    width: 120px;
+    height: 75px;
+    background: #d52d38;
+    border-radius: 8px;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 20px;
+    left: -8px;
+    width: 136px;
+    height: 25px;
+    background: #f2bd43;
+    border-radius: 6px;
+    z-index: 2;
+}
+
+.gift-ribbon {
+    position: absolute;
+    width: 20px;
+    height: 75px;
+    background: #f2bd43;
+    left: 50px;
+    bottom: 0;
+    z-index: 3;
+}
+
+.gift.open .gift-lid {
+    animation: openGift 0.8s forwards;
+}
+
+@keyframes openGift {
+    to {
+        transform: translateY(-70px) rotate(-25deg);
+        opacity: 0;
+    }
+}
+
+.gift.open {
+    animation: giftShake 0.5s;
+}
+
+@keyframes giftShake {
+    0%, 100% { transform: rotate(0); }
+    25% { transform: rotate(-8deg); }
+    75% { transform: rotate(8deg); }
+}
+
+#confetti {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.admin-card {
+    margin-top: 25px;
+}
+
+.admin-person {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #edf5ef;
+    padding: 14px;
+    margin-top: 10px;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.admin-person span {
+    font-weight: bold;
+}
+
+.admin-person small {
+    color: #20543d;
+}
+
+.admin-card button {
+    margin-top: 15px;
+}

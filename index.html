@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Invisible 🎁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <div class="snow">❄️ 🎄 ❄️</div>
+            <h1>Amigo Invisible</h1>
+            <p>¡La magia de regalar comienza aquí!</p>
+        </header>
+
+       <section class="card" id="setupCard">
+    <h2>🎅 Amigo Invisible</h2>
+
+    <label for="participantName">Añadir participante</label>
+
+    <div class="add-box">
+        <input
+            id="participantName"
+            type="text"
+            placeholder="Escribe un nombre..."
+        >
+
+        <button id="addButton">+</button>
+    </div>
+
+    <h3>Participantes (<span id="count">0</span>)</h3>
+
+    <ul id="participantList"></ul>
+
+    <button id="startButton" class="main-button">
+        🎁 Crear sorteo
+    </button>
+</section>
+
+<section class="card admin-card">
+
+    <h2>👑 Panel de administrador</h2>
+<label for="adminSecret">
+    🔐 Contraseña de administrador
+</label>
+
+<input
+    type="password"
+    id="adminSecret"
+    placeholder="Introduce tu contraseña"
+>
+    <p>Participantes registrados:
+    <span id="adminCount">8</span>
+</p>
+
+    <div id="adminList"></div>
+
+    <button id="generateCodes" class="main-button">
+        🔐 Generar códigos
+    </button>
+
+    <button id="copyCodes" class="main-button">
+        📋 Copiar códigos
+    </button>
+
+</section>
+
+<section class="card reveal-card" id="revealSection" hidden>
+
+    <h2>🎁 ¡Descubre tu amigo invisible!</h2>
+
+    <h2>🔐 Acceso familiar</h2>
+
+<label for="accessCode">Introduce tu código personal</label>
+
+<input
+    type="password"
+    id="accessCode"
+    placeholder="Ej. K7M92X"
+    maxlength="6"
+>
+
+<button id="loginButton" class="main-button">
+    🔐 Entrar
+</button>
+
+<p id="loginMessage"></p>
+
+<button id="revealButton" class="main-button" hidden>
+    🎁 Descubrir mi amigo invisible
+</button>
+
+    <div id="resultSection" hidden>
+
+        <h2>¡TE HA TOCADO REGALAR A...!</h2>
+
+        <div class="gift-container" id="giftContainer">
+    <div class="gift">
+        <div class="gift-lid"></div>
+        <div class="gift-box"></div>
+        <div class="gift-ribbon"></div>
+    </div>
+    <p>🎁 Preparando tu sorpresa...</p>
+</div>
+
+<canvas id="confetti"></canvas>
+
+        <div class="result-name" id="resultName"></div>
+
+        <p>😂 ¡Mucha suerte buscando el regalo!</p>
+
+        <video id="funnyVideo" controls playsinline>
+            Tu navegador no admite vídeos.
+        </video>
+
+    </div>
+
+</section>
+
+        <footer>
+            Hecho con ❤️ para todos!
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
